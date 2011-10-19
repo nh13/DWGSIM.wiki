@@ -89,6 +89,7 @@ So for SOLiD mate pair reads, the R3 tag (E2) is listed before the F3 tag (E1).
 For SOLiD paired end reads, the F3 tag (E1) is listed before the F5 tag (E2).
 
 === Output Mutations file ===
+
 The locations of introduced mutations are given in a <prefix>.mutations.txt text file.
 There are file columns:
 # the chromosome/contig name
