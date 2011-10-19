@@ -1,5 +1,3 @@
-= Simulating reads with ''dwgsim'' =
-
 For brevity, the default usage is shown.  
 More documentation can be made available upon request (don't hesitate to ask). 
 
