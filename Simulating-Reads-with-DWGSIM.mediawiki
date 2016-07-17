@@ -53,8 +53,8 @@ Read names are of the form:
  @<#1>_<#2>_<#3>_<#4>_<#5>_<#6>_<#7>_<#8>:<#9>:<#10>_<#11>:<#12>:<#13>_<#14>
 
 # contig name (chromsome name)
-# start end 1 (zero-based)
-# start end 2 (zero-based)
+# start end 1 (one-based)
+# start end 2 (one-based)
 # strand end 1 (0 - forward, 1 - reverse)
 # strand end 2 (0 - forward, 1 - reverse)
 # random read end 1 (0 - from the mutated reference, 1 - random)
