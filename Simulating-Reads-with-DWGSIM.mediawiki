@@ -70,19 +70,21 @@ Read names are of the form:
  @<#1>_<#2>_<#3>_<#4>_<#5>_<#6>_<#7>_<#8>:<#9>:<#10>_<#11>:<#12>:<#13>_<#14>
 
 # contig name (chromsome name)
-# start end 1 (one-based)
-# start end 2 (one-based)
-# strand end 1 (0 - forward, 1 - reverse)
-# strand end 2 (0 - forward, 1 - reverse)
-# random read end 1 (0 - from the mutated reference, 1 - random)
-# random read end 2 (0 - from the mutated reference, 1 - random)
-# number of sequencing errors end 1 (color errors for colorspace)
-# number of SNPs end 1
-# number of indels end 1
-# number of sequencing errors end 2 (color errors for colorspace)
-# number of SNPs end 2
-# number of indels end 2
+# start read 1 (one-based)
+# start read 2 (one-based)
+# strand read 1 (0 - forward, 1 - reverse)
+# strand read 2 (0 - forward, 1 - reverse)
+# random read 1 (0 - from the mutated reference, 1 - random)
+# random read 2 (0 - from the mutated reference, 1 - random)
+# number of sequencing errors read 1 (color errors for colorspace)
+# number of SNPs read 1
+# number of indels read 1
+# number of sequencing errors read 2 (color errors for colorspace)
+# number of SNPs read 2
+# number of indels read 2
 # read number (unique within a given contig/chromsome)
+
+Read 1 and reads 2 correspond to the first and second reads from a paired-end/mate-pair read respectively.
 
 === Mate Pair or Paired End Mode ===
 
