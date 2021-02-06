@@ -54,7 +54,7 @@ Options:
 Note: For SOLiD mate pair reads and BFAST, the first read is F3 and the second is R3. For SOLiD mate pair reads
 and BWA, the reads in the first file are R3 the reads annotated as the first read etc.
 
-NB: the -d option was previously incorrectly stated as being the outer distance, but is in fact the inner distance.  Thanks to Brent Pedersen!
+NB: the -d option was previously incorrectly stated as being the outer distance, but is in fact the inner distance.  Thanks to Brent Pedersen!  Now use the -i option to control if the distance is inner or outer.
 
 NB: the longest supported insertion is 255bp.
 
