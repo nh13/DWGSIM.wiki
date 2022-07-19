@@ -1,9 +1,0 @@
-Whole genome simulation can be performed with ''dwgsim''.
-''dwgsim'' is based off of ''wgsim'' found in [http://samtools.sf.net SAMtools] written by [http://lh3lh3.users.sourceforge.net/ Heng Li], and forked from [http://dnaa.sf.net DNAA].
-It was modified to handle ABI SOLiD and Ion Torrent data, as well as various assumptions about aligners and positions of indels.
-Many new features have been subsequently added.
-
-
-[https://github.com/nh13/DWGSIM/wiki/Simulating-Reads-with-DWGSIM Simulating Reads with DWGSIM]
-
-[https://github.com/nh13/DWGSIM/wiki/Evaluating-Mappings-from-DWGSIM Evaluating Mappings from DWGSIM]
